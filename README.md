@@ -1,3 +1,5 @@
+***проект в разработке***
+
 
 python build_ebook.py test.txt --title "test" --author "ChatGPT" --format html -o .
 
