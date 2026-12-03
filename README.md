@@ -1,5 +1,5 @@
 
-python build_ebook.py Письма_из_деревни_А.Н.Энгельгардт.pdf --title "Письма из деревни" --author "А.Н. Энгельгардт" --format both -o .
+python build_ebook.py test.txt --title "test" --author "ChatGPT" --format html -o .
 
 
 # build_ebook — сборка электронной книги из PDF / HTML / EPUB / TXT
